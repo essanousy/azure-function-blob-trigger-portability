@@ -1,0 +1,15 @@
+{
+  "profiles": {
+    "FileIngestionService": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7295"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker",
+      "launchUrl": "{Scheme}://{ServiceHost}:{ServicePort}",
+      "containerRunArguments": "--init",
+      "httpPort": 33524,
+      "useSSL": false
+    }
+  }
+}
